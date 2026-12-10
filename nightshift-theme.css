@@ -1,0 +1,45 @@
+/* NIGHTSHIFT — Neon Broadcast theme. Load after existing styles. */
+:root {
+  color-scheme: dark;
+  --ns-bg: #080810;
+  --ns-panel: #11101d;
+  --ns-line: #3a2a50;
+  --ns-violet: #a75af5;
+  --ns-magenta: #d846ef;
+  --ns-text: #e5e5f0;
+  --ns-muted: #b4acc9;
+}
+body {
+  background: radial-gradient(ellipse at 50% 0%, #24123b 0%, var(--ns-bg) 420px);
+  color: var(--ns-text);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+main { padding: 18px 16px 40px; }
+header {
+  padding: 18px 12px 22px;
+  background: #080810;
+  border: 1px solid var(--ns-line);
+  border-radius: 16px;
+  overflow: hidden;
+}
+/* Crop only the presentation image's sample footer; use the real Pegasus below. */
+.nightshift-brand { width: min(100%, 440px); aspect-ratio: 4 / 3; overflow: hidden; margin: 0 auto 12px; }
+.nightshift-logo { display: block; width: 100%; height: auto; margin: 0; }
+header small { display: block; }
+h1, h2, h3 { font-family: system-ui, -apple-system, sans-serif; font-weight: 700; color: var(--ns-text); }
+h2 { font-size: 25px; } h3 { font-size: 20px; }
+small, .muted { color: var(--ns-muted); }
+.panel { background: linear-gradient(145deg, #151321, var(--ns-panel)); border: 1px solid var(--ns-line); border-radius: 14px; padding: 18px; }
+.panel:before { border-color: var(--ns-violet); width: 26px; top: 0; left: 9px; }
+.tag { color: #d0a5ff; letter-spacing: 1.4px; }
+button, a.action { background: linear-gradient(110deg, #6026a9, #8038c8); border: 1px solid #a75af5; color: #fff; border-radius: 8px; font-weight: 600; }
+button.secondary { color: #e5ccff; background: #20172f; border-color: #6c458e; }
+button:focus-visible, a.action:focus-visible, summary:focus-visible, input:focus-visible { outline: 2px solid #e5ccff; outline-offset: 3px; }
+.bar { background: #2a2337; border-radius: 10px; overflow: hidden; height: 5px; }
+.bar i { background: linear-gradient(90deg, #8555f5, #d846ef); }
+summary { color: #d0a5ff; }
+input { accent-color: #a75af5; }
+.done { color: #9ee2bc; }
+footer { border-top: 1px solid var(--ns-line); padding-top: 20px; margin-top: 32px; }
+footer .pegasus { display: block; width: 68px; max-width: 22%; height: auto; margin: 0 auto 10px; filter: none; }
+footer small { line-height: 1.6; }
